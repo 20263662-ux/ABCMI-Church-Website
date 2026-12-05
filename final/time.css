@@ -1,0 +1,518 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: white;
+    overflow-x: hidden;
+}
+
+
+/**head**/
+
+.header {
+    width: 100%;
+    background-color: #073B7C;
+    color: white;
+    padding: 12px 3%;
+}
+
+.top-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+}
+
+.website-title h1 {
+    font-size: 32px;
+    font-style: italic;
+}
+
+.website-title p {
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.logo {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+
+/**Navigations**/
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    border-top: 1px solid white;
+    padding-top: 15px;
+    gap: 10px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #FFB52E;
+    border-bottom: 3px solid #FFB51B;
+}
+
+
+.worship-hero {
+    width: 100%;
+    min-height: 400px;
+
+    background-image:
+        linear-gradient(
+            rgba(3, 28, 65, 0.70),
+            rgba(3, 28, 65, 0.70)
+        ),
+        url("images/sh.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: 60px 6%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+    text-align: left;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    margin-bottom: 15px;
+    border-bottom: 4px solid #FFB52E;
+    display: inline-block;
+    padding-bottom: 8px;
+}
+
+.hero-content h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #FFB52E;
+    color: #073B7C;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 14px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: white;
+}
+
+
+.worship-intro {
+    width: 100%;
+    text-align: center;
+    padding: 45px 5%;
+}
+
+.worship-intro h1 {
+    color: #073B7C;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.worship-intro p {
+    color: #172A46;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 1000px;
+    margin: 0 auto 25px;
+}
+
+.worship-intro img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+
+.schedule {
+    width: 100%;
+    padding: 50px 4%;
+    background-color: #EAF4FC;
+    text-align: center;
+}
+
+.schedule h1 {
+    color: #073B7C;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.schedule-description {
+    color: #172A46;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.schedule-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.schedule-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 20px;
+    border-bottom: 5px solid #FFB52E;
+    transition: 0.3s;
+}
+
+.schedule-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.schedule-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 20px;
+    background-color: #073B7C;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.schedule-icon span {
+    font-size: 35px;
+}
+
+.schedule-card h2 {
+    color: #073B7C;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.schedule-day {
+    color: #333;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.schedule-time {
+    color: #C58B16;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.schedule-details {
+    color: #333;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+.expect {
+    width: 100%;
+    padding: 50px 4%;
+    text-align: center;
+    background-color: white;
+}
+
+.expect h1 {
+    color: #073B7C;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.expect-intro {
+    color: #172A46;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.expect-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.expect-card {
+    background-color: #E2F0FC;
+    border-radius: 20px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.expect-card:hover {
+    transform: translateY(-5px);
+}
+
+.expect-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.expect-card h2 {
+    color: #073B7C;
+    font-size: 24px;
+    margin: 20px 10px 10px;
+}
+
+.expect-card p {
+    color: #172A46;
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 0 20px;
+}
+
+
+.worship-verse {
+    width: 100%;
+    background-color: #073B7C;
+    color: white;
+    text-align: center;
+    padding: 55px 5%;
+}
+
+.worship-verse h2 {
+    color: #FFB52E;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.worship-verse p {
+    font-size: 22px;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.worship-verse span {
+    font-size: 18px;
+}
+
+
+.footer {
+    width: 100%;
+    background-color: #052B59;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    padding: 30px 3%;
+    gap: 20px;
+}
+
+.footer-logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.footer-info {
+    text-align: center;
+    padding: 10px 20px;
+    border-left: 2px solid white;
+}
+
+.footer-info h2 {
+    font-size: 17px;
+}
+
+.footer-info p {
+    color: #FFB52E;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    color: #FFB52E;
+    font-size: 19px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #FFB52E;
+}
+
+.footer-contact p {
+    font-size: 14px;
+}
+
+.copyright {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid white;
+    padding-top: 18px;
+    font-size: 14px;
+}
+
+
+
+@media screen and (max-width: 900px) {
+
+    .schedule-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .expect-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media screen and (max-width: 600px) {
+
+    .header {
+        padding: 12px 4%;
+    }
+
+    .website-title h1 {
+        font-size: 21px;
+    }
+
+    .website-title p {
+        font-size: 12px;
+    }
+
+    .logo {
+        width: 55px;
+        height: 55px;
+    }
+
+    .navbar {
+        justify-content: center;
+        gap: 3px;
+    }
+
+    .navbar a {
+        font-size: 11px;
+        padding: 7px;
+    }
+
+    .worship-hero {
+        min-height: 380px;
+        padding: 40px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+    .hero-content h2 {
+        font-size: 21px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .worship-intro h1,
+    .schedule h1,
+    .expect h1 {
+        font-size: 28px;
+    }
+
+    .worship-intro p {
+        font-size: 16px;
+    }
+
+    .schedule-container {
+        grid-template-columns: 1fr;
+    }
+
+    .expect-container {
+        grid-template-columns: 1fr;
+    }
+
+    .expect-card img {
+        height: 220px;
+    }
+
+    .worship-verse h2 {
+        font-size: 24px;
+    }
+
+    .worship-verse p {
+        font-size: 18px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 5%;
+    }
+
+    .footer-info {
+        border-left: none;
+    }
+
+    .footer-links,
+    .footer-contact {
+        align-items: center;
+    }
+
+}
