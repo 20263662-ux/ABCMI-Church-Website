@@ -1,0 +1,607 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: white;
+    overflow-x: hidden;
+}
+
+
+.header {
+    width: 100%;
+    background-color: #073B7C;
+    color: white;
+    padding: 15px 3%;
+}
+
+
+.top-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+}
+
+.website-title h1 {
+    font-size: 32px;
+    font-style: italic;
+}
+
+.website-title p {
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    border-top: 1px solid white;
+    padding-top: 20px;
+    gap: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #FFB52E;
+    border-bottom: 3px solid #FFB51B;
+}
+
+
+
+.hero {
+    width: 100%;
+    min-height: 650px;
+
+    /* Background Image */
+    background-image:
+        linear-gradient(
+            rgba(5, 17, 42, 0.65),
+            rgba(5, 17, 42, 0.65)
+        ),
+        url("images/dance.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* Align Content to the Left */
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: 80px 8%;
+
+    color: white;
+}
+
+
+.hero-content {
+    max-width: 650px;
+    text-align: left;
+}
+
+.hero-content h1 {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+.hero-content h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+.hero-content p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+
+
+.hero-button {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 15px 30px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #FFB52E;
+    color: #073B7C;
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 6%;
+        background-position: center;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .hero-content h2 {
+        font-size: 23px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+}
+
+.welcome {
+    width: 100%;
+    padding: 55px 5%;
+    text-align: center;
+}
+
+.welcome h1 {
+    color: #073B7C;
+    font-size: 42px;
+    margin-bottom: 30px;
+}
+
+.welcome-image {
+    width: 100%;
+    max-height: 600px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.welcome-description {
+    color: #073B7C;
+    font-size: 19px;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+
+
+.introduction {
+    width: 100%;
+    padding: 40px 5%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: #E2F0FC;
+}
+
+.intro-box {
+    flex: 1;
+    padding: 35px;
+    background-color: white;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.intro-box h2 {
+    color: #073B7C;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.intro-box p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.intro-box a {
+    display: inline-block;
+    background-color: #073B7C;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.intro-box a:hover {
+    background-color: #FFB52E;
+    color: #073B7C;
+}
+
+
+.verse {
+    width: 100%;
+    background-color: #073B7C;
+    color: white;
+    text-align: center;
+    padding: 65px 5%;
+}
+
+.verse h2 {
+    color: #FFB52E;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.verse p {
+    font-size: 23px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.verse span {
+    font-size: 18px;
+}
+
+
+
+.footer {
+    width: 100%;
+    background-color: #052B59;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    padding: 30px 3%;
+    gap: 20px;
+}
+
+.footer-logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.footer-info {
+    text-align: center;
+    padding: 10px 20px;
+    border-left: 2px solid white;
+}
+
+.footer-info h2 {
+    font-size: 17px;
+}
+
+.footer-info p {
+    color: #FFB52E;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    color: #FFB52E;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #FFB52E;
+}
+
+.footer-contact p {
+    font-size: 14px;
+}
+
+.copyright {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid white;
+    padding-top: 18px;
+    font-size: 14px;
+}
+
+
+@media screen and (max-width: 768px) {
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+   
+    .header {
+        padding: 15px 5%;
+    }
+
+    .top-header {
+        align-items: center;
+        gap: 15px;
+    }
+
+    .website-title {
+        min-width: 0;
+    }
+
+    .website-title h1 {
+        font-size: 25px;
+    }
+
+    .website-title p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+        flex-shrink: 0;
+    }
+
+
+    .navbar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-content: center;
+        gap: 5px;
+        padding-top: 15px;
+    }
+
+    .navbar a {
+        text-align: center;
+        font-size: 13px;
+        padding: 10px 5px;
+    }
+
+
+    .hero {
+        min-height: 480px;
+        height: auto;
+        padding: 60px 6%;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+    }
+
+    .hero-content h2 {
+        font-size: 23px;
+        line-height: 1.4;
+        margin-bottom: 20px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        line-height: 1.7;
+        margin-bottom: 25px;
+    }
+
+    .hero-button {
+        display: inline-block;
+        padding: 12px 18px;
+        font-size: 13px;
+        line-height: 1.5;
+        max-width: 100%;
+    }
+
+
+    .welcome {
+        padding: 40px 5%;
+    }
+
+    .welcome h1 {
+        font-size: 28px;
+        line-height: 1.4;
+        margin-bottom: 20px;
+    }
+
+    .welcome-image {
+        width: 100%;
+        height: auto;
+        max-height: 350px;
+        object-fit: contain;
+        border-radius: 15px;
+    }
+
+    .welcome-description {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+
+    .introduction {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 30px 5%;
+        gap: 20px;
+    }
+
+    .intro-box {
+        width: 100%;
+        flex: none;
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .intro-box h2 {
+        font-size: 24px;
+    }
+
+    .intro-box p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .intro-box a {
+        font-size: 14px;
+        padding: 12px 16px;
+        max-width: 100%;
+    }
+
+  
+    .verse {
+        padding: 45px 6%;
+    }
+
+    .verse h2 {
+        font-size: 24px;
+        line-height: 1.5;
+    }
+
+    .verse p {
+        font-size: 18px;
+        line-height: 1.7;
+    }
+
+    .verse span {
+        font-size: 16px;
+    }
+
+  
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 35px 5%;
+        gap: 25px;
+    }
+
+    .footer-logo img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .footer-info {
+        border-left: none;
+        border-top: 1px solid white;
+        border-bottom: 1px solid white;
+        padding: 20px 10px;
+        width: 100%;
+    }
+
+    .footer-info h2 {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .footer-links,
+    .footer-contact {
+        align-items: center;
+        width: 100%;
+    }
+
+    .footer-links a {
+        font-size: 15px;
+        padding: 3px;
+    }
+
+    .footer-contact p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .copyright {
+        font-size: 12px;
+        line-height: 1.6;
+        padding-top: 20px;
+    }
+
+}
+
+
+@media screen and (max-width: 400px) {
+
+    .website-title h1 {
+        font-size: 21px;
+    }
+
+    .website-title p {
+        font-size: 12px;
+    }
+
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+        padding: 9px 3px;
+    }
+
+    .hero {
+        padding: 45px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content h2 {
+        font-size: 20px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .welcome h1 {
+        font-size: 25px;
+    }
+
+    .intro-box {
+        padding: 22px 16px;
+    }
+
+    .verse h2 {
+        font-size: 21px;
+    }
+
+    .verse p {
+        font-size: 16px;
+    }
+
+}
+

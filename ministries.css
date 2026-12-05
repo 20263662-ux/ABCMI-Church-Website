@@ -1,0 +1,605 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #0D376B;
+    background: white;
+    overflow-x: hidden;
+}
+
+/**top design sa title Moment keneme**/
+header {
+    width: 100%;
+    background: #103F79;
+    color: white;
+}
+
+.header-top {
+    width: 100%;
+    padding: 18px 3.2%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid white;
+}
+
+.site-title h1 {
+    font-size: 36px;
+    font-style: italic;
+}
+
+.site-title p {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.header-top img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 18px 2%;
+}
+
+/**color ng nav**/
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+/**yellow na color sa mga nav or nagpapagalaw**/
+
+nav a:hover {
+    color: #FFB51B;
+    border-bottom: 3px solid #FFB51B;
+}
+
+.hero {
+    width: 100%;
+    min-height: 380px;
+    background:
+        linear-gradient(rgba(5, 30, 60, 0.72),
+                        rgba(5, 30, 60, 0.72)),
+        url("./images/aniversary.jpg") center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 6%;
+}
+
+/**pinalaki yung text**/
+.hero-content h2 {
+    color: white;
+    font-size: 75px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    color: white;
+    font-size: 23px;
+}
+
+.feature-image {
+    width: 100%;
+    height: 480px;
+}
+
+.feature-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/**intro text**/
+.introduction {
+    width: 100%;
+    text-align: center;
+    padding: 75px 10%;
+}
+
+.introduction h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.introduction p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 19px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.ministry {
+    width: 100%;
+    min-height: 420px;
+    display: flex;
+    align-items: stretch;
+    box-sizing: border-box;
+}
+
+.ministry.reverse {
+    flex-direction: row-reverse;
+}
+
+/**pinagilid**/
+.ministry-image {
+    width: 50%;
+    min-height: 420px;
+    overflow: hidden;
+}
+
+.ministry-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+/**naglagay ng bgcolor sa may text**/
+.ministry-content {
+    width: 50%;
+    padding: 70px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #fefff6;
+}
+
+.ministry-content span {
+    color: #E5A000;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.ministry-content h2 {
+    font-size: 43px;
+    margin: 12px 0;
+}
+
+.ministry-content p {
+    color: #555;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+/**pinunta nya sa gitna**/
+.church-video {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background: #FFFCF6;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/**naging full screen or na occupied nya yung both edge**/
+.church-video video {
+    display: block;
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 0;
+}
+
+
+/**design ng nasa baba banda sa may part ng Be part of..**/
+.join {
+    width: 100%;
+    padding: 75px 20px;
+    text-align: center;
+    background: #103F79;
+    color: white;
+}
+
+.join h2 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.join p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/**box ng join us na clickable link**/
+.join a {
+    display: inline-block;
+    background: #FFB51B;
+    color: #103F79;
+    text-decoration: none;
+    padding: 13px 28px;
+    font-weight: bold;
+}
+
+
+.footer {
+    width: 100%;
+    background-color: #052B59;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    padding: 30px 3%;
+    gap: 20px;
+}
+
+.footer-logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.footer-info {
+    text-align: center;
+    padding: 10px 20px;
+    border-left: 2px solid white;
+}
+
+.footer-info h2 {
+    font-size: 17px;
+}
+
+.footer-info p {
+    color: #FFB52E;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    color: #FFB52E;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #FFB52E;
+}
+
+.footer-contact p {
+    font-size: 14px;
+}
+
+.copyright {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid white;
+    padding-top: 18px;
+    font-size: 14px;
+}
+
+
+
+
+
+@media screen and (max-width: 900px) {
+
+    .site-title h1 {
+        font-size: 30px;
+    }
+
+    .site-title p {
+        font-size: 15px;
+    }
+
+    .header-top img {
+        width: 65px;
+        height: 65px;
+    }
+
+    nav {
+        gap: 10px;
+        padding: 15px 3%;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .hero {
+        min-height: 300px;
+        padding: 50px 5%;
+    }
+
+    .hero-content h2 {
+        font-size: 55px;
+    }
+
+    .hero-content p {
+        font-size: 20px;
+    }
+
+    .introduction {
+        padding: 55px 7%;
+    }
+
+    .introduction h2 {
+        font-size: 38px;
+    }
+
+    .introduction p {
+        font-size: 17px;
+    }
+
+    .ministry {
+        min-height: 350px;
+    }
+
+    .ministry-image {
+        width: 50%;
+        min-height: 350px;
+    }
+
+    .ministry-image img {
+        min-height: 350px;
+    }
+
+    .ministry-content {
+        width: 50%;
+        padding: 35px;
+    }
+
+    .ministry-content h2 {
+        font-size: 32px;
+    }
+
+    .ministry-content p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .church-video video {
+        height: 400px;
+    }
+
+    .footer {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .footer-info {
+        border-left: none;
+    }
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    .header-top {
+        padding: 15px 5%;
+        gap: 10px;
+    }
+
+    .site-title h1 {
+        font-size: 23px;
+    }
+
+    .site-title p {
+        font-size: 12px;
+    }
+
+    .header-top img {
+        width: 50px;
+        height: 50px;
+    }
+
+    nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        padding: 12px 5%;
+        text-align: center;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 10px 5px;
+    }
+
+    nav a:hover {
+        border-bottom: 2px solid #FFB51B;
+    }
+
+    .hero {
+        min-height: 250px;
+        padding: 40px 6%;
+        background-position: center;
+    }
+
+    .hero-content h2 {
+        font-size: 38px;
+        line-height: 1.2;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .introduction {
+        padding: 40px 7%;
+    }
+
+    .introduction h2 {
+        font-size: 30px;
+    }
+
+    .introduction p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+   
+    .ministry,
+    .ministry.reverse {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .ministry-image {
+        width: 100%;
+        height: 280px;
+        min-height: 280px;
+    }
+
+    .ministry-image img {
+        width: 100%;
+        height: 280px;
+        min-height: 280px;
+        object-fit: cover;
+    }
+
+    .ministry-content {
+        width: 100%;
+        padding: 35px 8%;
+    }
+
+    .ministry-content span {
+        font-size: 12px;
+    }
+
+    .ministry-content h2 {
+        font-size: 30px;
+        margin: 10px 0;
+    }
+
+    .ministry-content p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .church-video video {
+        height: 260px;
+    }
+
+  
+    .footer {
+        flex-direction: column;
+        padding: 30px 6%;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .footer-logo img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .footer-info {
+        padding: 10px 0;
+        border-left: none;
+    }
+
+    .footer-info h2 {
+        font-size: 15px;
+    }
+
+    .footer-links,
+    .footer-contact {
+        align-items: center;
+    }
+
+    .footer-links h3,
+    .footer-contact h3 {
+        font-size: 17px;
+    }
+
+    .footer-links a,
+    .footer-contact p {
+        font-size: 13px;
+    }
+
+    .copyright {
+        font-size: 12px;
+        padding-top: 15px;
+    }
+}
+
+
+
+@media screen and (max-width: 380px) {
+
+    .site-title h1 {
+        font-size: 20px;
+    }
+
+    .site-title p {
+        font-size: 11px;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .introduction h2 {
+        font-size: 26px;
+    }
+
+    .ministry-image,
+    .ministry-image img {
+        height: 230px;
+        min-height: 230px;
+    }
+
+    .ministry-content {
+        padding: 30px 7%;
+    }
+
+    .ministry-content h2 {
+        font-size: 26px;
+    }
+
+    .ministry-content p {
+        font-size: 15px;
+    }
+
+    .church-video video {
+        height: 220px;
+    }
+}
+
+
+
