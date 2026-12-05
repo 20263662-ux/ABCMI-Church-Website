@@ -387,38 +387,273 @@ body {
 }
 
 
-@media screen and (max-width: 900px) {
 
-    .mission-vision {
-        flex-direction: column;
+
+@media screen and (max-width: 768px) {
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
     }
 
-    .beliefs {
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .top-header {
+        gap: 12px;
+        align-items: center;
+    }
+
+    .website-title {
+        min-width: 0;
+    }
+
+    .website-title h1 {
+        font-size: 25px;
+    }
+
+    .website-title p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+        flex-shrink: 0;
+    }
+
+
+    .navbar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px;
+        padding-top: 15px;
+    }
+
+    .navbar a {
+        text-align: center;
+        font-size: 13px;
+        padding: 10px 5px;
+    }
+
+
+    .about-hero {
+        min-height: 380px;
+        padding: 50px 6%;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+        margin-bottom: 15px;
+        border-bottom-width: 3px;
+    }
+
+    .hero-content h2 {
+        font-size: 22px;
+        line-height: 1.5;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+  
+    .our-story {
         flex-direction: column;
         align-items: stretch;
-    }
-
-    .belief-image {
-        flex: 1;
-        width: 100%;
-    }
-
-    .belief-image img {
-        height: 250px;
+        gap: 25px;
+        padding: 35px 5%;
     }
 
     .story-image {
-        flex: 0 0 40%;
+        width: 100%;
+        flex: none;
+    }
+
+    .story-image img {
+        width: 100%;
+        height: auto;
+        max-height: 350px;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+
+    .story-content {
+        width: 100%;
+        flex: none;
+    }
+
+    .story-content h1 {
+        font-size: 30px;
+    }
+
+    .story-content p {
+        font-size: 16px;
+        line-height: 1.8;
+        text-align: left;
+    }
+
+  
+    .mission-vision {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 0 5% 30px;
+    }
+
+    .mission-card,
+    .vision-card {
+        width: 100%;
+        flex: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 25px 20px;
+        border-radius: 20px;
+    }
+
+    .card-icon {
+        flex: none;
+        width: 75px;
+        height: 75px;
+    }
+
+    .card-icon span {
+        font-size: 40px;
+    }
+
+    .card-content {
+        width: 100%;
+        border-left: none;
+        border-top: 4px solid #FFB52E;
+        padding: 18px 0 0;
+    }
+
+    .card-content h2 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .card-content p {
+        font-size: 16px;
+        line-height: 1.7;
+        text-align: left;
+    }
+
+   
+    .beliefs {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+        padding: 0 5% 30px;
+    }
+
+    .belief-content {
+        width: 100%;
+        flex: none;
+    }
+
+    .belief-content p {
+        font-size: 16px;
+        line-height: 1.8;
+        text-align: left;
+    }
+
+    .belief-image {
+        width: 100%;
+        flex: none;
+    }
+
+    .belief-image img {
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+
+    /* DRIVING FORCE */
+    .driving-force {
+        padding: 40px 5%;
+    }
+
+    .driving-force h2 {
+        font-size: 22px;
+        line-height: 1.5;
+    }
+
+    .driving-force h1 {
+        font-size: 27px;
+        line-height: 1.5;
+    }
+
+    .driving-force p {
+        font-size: 18px;
+    }
+
+  
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 35px 5%;
+        gap: 25px;
+    }
+
+    .footer-logo img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .footer-info {
+        width: 100%;
+        border-left: none;
+        border-top: 1px solid white;
+        border-bottom: 1px solid white;
+        padding: 20px 10px;
+    }
+
+    .footer-info h2 {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .footer-links,
+    .footer-contact {
+        width: 100%;
+        align-items: center;
+    }
+
+    .footer-links a {
+        font-size: 15px;
+        padding: 3px;
+    }
+
+    .footer-contact p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .copyright {
+        font-size: 12px;
+        line-height: 1.6;
+        padding-top: 20px;
     }
 
 }
 
 
-@media screen and (max-width: 600px) {
-
-    .header {
-        padding: 12px 4%;
-    }
+@media screen and (max-width: 400px) {
 
     .website-title h1 {
         font-size: 21px;
@@ -429,132 +664,35 @@ body {
     }
 
     .logo {
-        width: 55px;
-        height: 55px;
-    }
-
-    .navbar {
-        justify-content: center;
-        gap: 3px;
+        width: 50px;
+        height: 50px;
     }
 
     .navbar a {
-        font-size: 11px;
-        padding: 7px;
-    }
-
-    .about-hero {
-        min-height: 350px;
-        padding: 40px 6%;
-        background-position: center;
+        font-size: 12px;
+        padding: 9px 3px;
     }
 
     .hero-content h1 {
-        font-size: 45px;
+        font-size: 38px;
     }
 
     .hero-content h2 {
-        font-size: 21px;
-    }
-
-    .hero-content p {
-        font-size: 16px;
-    }
-
-    .our-story {
-        flex-direction: column;
-        padding: 30px 5%;
-        gap: 20px;
-    }
-
-    .story-image {
-        width: 100%;
-    }
-
-    .story-image img {
-        height: 220px;
+        font-size: 20px;
     }
 
     .story-content h1 {
-        font-size: 30px;
-    }
-
-    .story-content p {
-        font-size: 16px;
-    }
-
-    .mission-vision {
-        padding: 0 5% 25px;
-        gap: 15px;
-    }
-
-    .mission-card,
-    .vision-card {
-        flex-direction: column;
-        text-align: center;
-        padding: 25px 20px;
-    }
-
-    .card-content {
-        border-left: none;
-        border-top: 4px solid #FFB52E;
-        padding: 15px 0 0;
-    }
-
-    .card-content h2 {
-        font-size: 25px;
+        font-size: 27px;
     }
 
     .card-content p {
-        font-size: 16px;
-    }
-
-    .beliefs {
-        padding: 0 5% 25px;
-        gap: 20px;
-    }
-
-    .belief-content h1 {
-        font-size: 30px;
-    }
-
-    .belief-content p {
-        font-size: 16px;
-    }
-
-    .belief-image img {
-        height: 190px;
-    }
-
-    .driving-force {
-        padding: 35px 15px;
-    }
-
-    .driving-force h2 {
-        font-size: 23px;
+        font-size: 15px;
     }
 
     .driving-force h1 {
-        font-size: 25px;
-    }
-
-    .driving-force p {
-        font-size: 19px;
-    }
-
-    .footer {
-        flex-direction: column;
-        text-align: center;
-        padding: 30px 5%;
-    }
-
-    .footer-info {
-        border-left: none;
-    }
-
-    .footer-links,
-    .footer-contact {
-        align-items: center;
+        font-size: 23px;
     }
 
 }
+
+

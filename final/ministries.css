@@ -308,3 +308,298 @@ nav a:hover {
 
 
 
+
+@media screen and (max-width: 900px) {
+
+    .site-title h1 {
+        font-size: 30px;
+    }
+
+    .site-title p {
+        font-size: 15px;
+    }
+
+    .header-top img {
+        width: 65px;
+        height: 65px;
+    }
+
+    nav {
+        gap: 10px;
+        padding: 15px 3%;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .hero {
+        min-height: 300px;
+        padding: 50px 5%;
+    }
+
+    .hero-content h2 {
+        font-size: 55px;
+    }
+
+    .hero-content p {
+        font-size: 20px;
+    }
+
+    .introduction {
+        padding: 55px 7%;
+    }
+
+    .introduction h2 {
+        font-size: 38px;
+    }
+
+    .introduction p {
+        font-size: 17px;
+    }
+
+    .ministry {
+        min-height: 350px;
+    }
+
+    .ministry-image {
+        width: 50%;
+        min-height: 350px;
+    }
+
+    .ministry-image img {
+        min-height: 350px;
+    }
+
+    .ministry-content {
+        width: 50%;
+        padding: 35px;
+    }
+
+    .ministry-content h2 {
+        font-size: 32px;
+    }
+
+    .ministry-content p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .church-video video {
+        height: 400px;
+    }
+
+    .footer {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .footer-info {
+        border-left: none;
+    }
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    .header-top {
+        padding: 15px 5%;
+        gap: 10px;
+    }
+
+    .site-title h1 {
+        font-size: 23px;
+    }
+
+    .site-title p {
+        font-size: 12px;
+    }
+
+    .header-top img {
+        width: 50px;
+        height: 50px;
+    }
+
+    nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        padding: 12px 5%;
+        text-align: center;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 10px 5px;
+    }
+
+    nav a:hover {
+        border-bottom: 2px solid #FFB51B;
+    }
+
+    .hero {
+        min-height: 250px;
+        padding: 40px 6%;
+        background-position: center;
+    }
+
+    .hero-content h2 {
+        font-size: 38px;
+        line-height: 1.2;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .introduction {
+        padding: 40px 7%;
+    }
+
+    .introduction h2 {
+        font-size: 30px;
+    }
+
+    .introduction p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+   
+    .ministry,
+    .ministry.reverse {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .ministry-image {
+        width: 100%;
+        height: 280px;
+        min-height: 280px;
+    }
+
+    .ministry-image img {
+        width: 100%;
+        height: 280px;
+        min-height: 280px;
+        object-fit: cover;
+    }
+
+    .ministry-content {
+        width: 100%;
+        padding: 35px 8%;
+    }
+
+    .ministry-content span {
+        font-size: 12px;
+    }
+
+    .ministry-content h2 {
+        font-size: 30px;
+        margin: 10px 0;
+    }
+
+    .ministry-content p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .church-video video {
+        height: 260px;
+    }
+
+  
+    .footer {
+        flex-direction: column;
+        padding: 30px 6%;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .footer-logo img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .footer-info {
+        padding: 10px 0;
+        border-left: none;
+    }
+
+    .footer-info h2 {
+        font-size: 15px;
+    }
+
+    .footer-links,
+    .footer-contact {
+        align-items: center;
+    }
+
+    .footer-links h3,
+    .footer-contact h3 {
+        font-size: 17px;
+    }
+
+    .footer-links a,
+    .footer-contact p {
+        font-size: 13px;
+    }
+
+    .copyright {
+        font-size: 12px;
+        padding-top: 15px;
+    }
+}
+
+
+
+@media screen and (max-width: 380px) {
+
+    .site-title h1 {
+        font-size: 20px;
+    }
+
+    .site-title p {
+        font-size: 11px;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .introduction h2 {
+        font-size: 26px;
+    }
+
+    .ministry-image,
+    .ministry-image img {
+        height: 230px;
+        min-height: 230px;
+    }
+
+    .ministry-content {
+        padding: 30px 7%;
+    }
+
+    .ministry-content h2 {
+        font-size: 26px;
+    }
+
+    .ministry-content p {
+        font-size: 15px;
+    }
+
+    .church-video video {
+        height: 220px;
+    }
+}
+
+
+

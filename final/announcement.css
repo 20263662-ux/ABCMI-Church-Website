@@ -270,4 +270,251 @@ html {
 
 
 
+@media screen and (max-width: 900px) {
+
+    .website-title h1 {
+        font-size: 28px;
+    }
+
+    .website-title p {
+        font-size: 14px;
+    }
+
+    .logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .navbar {
+        gap: 8px;
+        padding-top: 15px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .activities-hero {
+        min-height: 350px;
+        padding: 50px 5%;
+    }
+
+    .activities-hero-content h1 {
+        font-size: 60px;
+    }
+
+    .activities-hero-content p {
+        font-size: 21px;
+        line-height: 1.5;
+    }
+
+    .announcement-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        padding: 40px 5%;
+    }
+
+    .event-content {
+        padding: 20px;
+    }
+
+    .event-content h3 {
+        font-size: 19px;
+    }
+
+    .event-description {
+        font-size: 14px;
+    }
+
+    .footer {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .footer-info {
+        border-left: none;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+
+    .header {
+        padding: 12px 5%;
+    }
+
+    .top-header {
+        gap: 10px;
+        padding-bottom: 12px;
+    }
+
+    .website-title h1 {
+        font-size: 23px;
+    }
+
+    .website-title p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .navbar {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+        padding-top: 12px;
+        text-align: center;
+    }
+
+    .navbar a {
+        font-size: 12px;
+        padding: 10px 4px;
+    }
+
+    .navbar a:hover {
+        border-bottom: 2px solid #FFB51B;
+    }
+
+   
+    .activities-hero {
+        min-height: 260px;
+        padding: 35px 6%;
+        background-position: center;
+    }
+
+    .activities-hero-content h1 {
+        font-size: 38px;
+        line-height: 1.2;
+        margin-bottom: 12px;
+    }
+
+    .activities-hero-content p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+  
+    .announcement-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 35px 6%;
+    }
+
+    .event-card {
+        width: 100%;
+    }
+
+    .event-date {
+        padding: 18px 10px;
+    }
+
+    .event-date span {
+        font-size: 13px;
+    }
+
+    .event-date h2 {
+        font-size: 30px;
+    }
+
+    .event-content {
+        padding: 22px;
+    }
+
+    .category {
+        font-size: 11px;
+    }
+
+    .event-content h3 {
+        font-size: 20px;
+        line-height: 1.4;
+        margin: 12px 0;
+    }
+
+    .event-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .footer {
+        flex-direction: column;
+        padding: 30px 6%;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .footer-logo img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .footer-info {
+        padding: 10px 0;
+        border-left: none;
+    }
+
+    .footer-info h2 {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .footer-links,
+    .footer-contact {
+        align-items: center;
+    }
+
+    .footer-links h3,
+    .footer-contact h3 {
+        font-size: 17px;
+    }
+
+    .footer-links a,
+    .footer-contact p {
+        font-size: 13px;
+    }
+
+    .copyright {
+        font-size: 12px;
+        padding-top: 15px;
+    }
+}
+
+
+
+@media screen and (max-width: 380px) {
+
+    .website-title h1 {
+        font-size: 20px;
+    }
+
+    .website-title p {
+        font-size: 11px;
+    }
+
+    .activities-hero-content h1 {
+        font-size: 32px;
+    }
+
+    .activities-hero-content p {
+        font-size: 14px;
+    }
+
+    .event-content {
+        padding: 18px;
+    }
+
+    .event-content h3 {
+        font-size: 18px;
+    }
+
+    .event-description {
+        font-size: 13px;
+    }
+}
+
+
 
